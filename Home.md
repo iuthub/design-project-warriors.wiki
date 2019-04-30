@@ -3,7 +3,7 @@ Welcome to the design-project-warriors wiki!
 
 Username: ORaEoDPvaV
 
-Password: MH6zvnpk5l
+Password: *********
 
 Database Name: ORaEoDPvaV
 
