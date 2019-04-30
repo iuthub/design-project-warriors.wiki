@@ -1,9 +1,11 @@
 Welcome to the design-project-warriors wiki!
-Username: KbRFDeiN3p
 
-Password: N9lOzwnu04
 
-Database Name: KbRFDeiN3p
+Username: ORaEoDPvaV
+
+Password: MH6zvnpk5l
+
+Database Name: ORaEoDPvaV
 
 Server: remotemysql.com
 
